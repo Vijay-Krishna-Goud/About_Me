@@ -3,7 +3,9 @@
 
 **Senior Technical Recruiter | Talent Acquisition Specialist | Hyderabad, India**
 
-Dynamic recruitment professional with 8+ years of experience in IT and non-IT hiring. Passionate about connecting top tech talent with innovative companies. Expertise in full-cycle recruitment, sourcing strategies, and building diverse teams.
+Dynamic recruitment professional with 8+ years of experience in IT and non-IT hiring. Passionate about connecting top tech talent with innovative companies. 
+
+Expertise in full-cycle recruitment, sourcing strategies, and building diverse teams.
 
 🔭 Currently: Exploring AI-driven recruitment tools and market trends in Indian tech hiring.
 
